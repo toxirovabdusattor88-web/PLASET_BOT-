@@ -1,0 +1,17 @@
+{
+  "name": "plaset-ai-telegram-bot",
+  "version": "1.0.1",
+  "private": true,
+  "description": "PLASET AI Telegram tools catalog and ordering bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
